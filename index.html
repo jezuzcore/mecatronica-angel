@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mecatrónica Ángel | Especialistas en GNV, GLP y Gasolina</title>
+    <meta name="description" content="Taller mecatrónico especializado en diagnóstico, mantenimiento y reparación de vehículos a gasolina y convertidos a GNV/GLP.">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fa-solid fa-microchip"></i>
+            <span>MECATRÓNICA <strong>ÁNGEL</strong></span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#diagnostico">Pre-Diagnóstico</a></li>
+            <li><a href="#contacto" class="btn-primary">Agendar Cita</a></li>
+        </ul>
+        <div class="hamburger">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="inicio" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="glitch" data-text="TECNOLOGÍA Y PRECISIÓN AUTOMOTRIZ">TECNOLOGÍA Y PRECISIÓN AUTOMOTRIZ</h1>
+            <p>Especialistas en la detección y solución de fallas complejas en vehículos convertidos a GNV, GLP y motores a gasolina.</p>
+            <div class="hero-buttons">
+                <a href="#diagnostico" class="btn-glow">Diagnosticar Mi Auto <i class="fa-solid fa-stethoscope"></i></a>
+                <a href="#servicios" class="btn-outline">Nuestros Servicios</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Stats / Trust Section -->
+    <section class="stats">
+        <div class="stat-card">
+            <i class="fa-solid fa-car-burst"></i>
+            <h3>+5,000</h3>
+            <p>Vehículos Reparados</p>
+        </div>
+        <div class="stat-card">
+            <i class="fa-solid fa-gas-pump"></i>
+            <h3>Especialistas</h3>
+            <p>GNV & GLP (3ra y 5ta gen)</p>
+        </div>
+        <div class="stat-card">
+            <i class="fa-solid fa-laptop-medical"></i>
+            <h3>Escaneo Avanzado</h3>
+            <p>Diagnóstico Computarizado</p>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="servicios" class="services">
+        <div class="section-header">
+            <h2>NUESTROS <span>SERVICIOS</span></h2>
+            <p>Soluciones integrales de mecatrónica con tecnología de punta</p>
+        </div>
+        
+        <div class="services-grid">
+            <div class="service-card glass">
+                <img src="assets/gas_engine.png" alt="Sistemas de Gas">
+                <div class="service-content">
+                    <div class="service-icon"><i class="fa-solid fa-leaf"></i></div>
+                    <h3>Sistemas GNV y GLP</h3>
+                    <p>Mantenimiento preventivo y correctivo, calibración de gas, cambio de filtros y solución a pérdida de potencia.</p>
+                </div>
+            </div>
+
+            <div class="service-card glass">
+                <img src="assets/scanner.png" alt="Diagnóstico Computarizado">
+                <div class="service-content">
+                    <div class="service-icon"><i class="fa-solid fa-display"></i></div>
+                    <h3>Escaneo y Diagnóstico</h3>
+                    <p>Análisis electrónico con escáner OBD-II avanzado y osciloscopio para sensores, actuadores y ECU.</p>
+                </div>
+            </div>
+
+            <div class="service-card glass">
+                <div class="img-placeholder" style="background: linear-gradient(135deg, #ff9a44 0%, #fc6076 100%); display:flex; align-items:center; justify-content:center; height:200px;">
+                    <i class="fa-solid fa-oil-can fa-4x" style="color:white; opacity:0.8;"></i>
+                </div>
+                <div class="service-content">
+                    <div class="service-icon"><i class="fa-solid fa-wrench"></i></div>
+                    <h3>Mecánica de Gasolina</h3>
+                    <p>Afinamiento electrónico, limpieza de inyectores por ultrasonido, revisión de bujías y bobinas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Diagnostic Section -->
+    <section id="diagnostico" class="diagnostic-tool">
+        <div class="diagnostic-container glass">
+            <div class="diagnostic-left">
+                <h2>Simulador de <span>Pre-Diagnóstico</span></h2>
+                <p>¿Tu vehículo presenta fallas? Selecciona los síntomas y nuestro asistente inteligente sugerirá la posible causa y solución.</p>
+                <div class="diagnostic-form">
+                    <div class="input-group">
+                        <label for="combustible">Tipo de Combustible</label>
+                        <select id="combustible">
+                            <option value="dual">Dual (Gasolina + GNV/GLP)</option>
+                            <option value="gasolina">Solo Gasolina</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <label for="sintoma">¿Qué problema presenta?</label>
+                        <select id="sintoma">
+                            <option value="" disabled selected>Selecciona un síntoma...</option>
+                            <option value="tirones">Tirones al acelerar (Cascabeleo)</option>
+                            <option value="check_engine">Luz de Check Engine encendida</option>
+                            <option value="no_pasa_gas">No cambia a gas (se regresa a gasolina)</option>
+                            <option value="olor_gas">Fuerte olor a gas en la cabina</option>
+                            <option value="ralenti_inestable">El motor se apaga o sube/baja RPM en mínimo (Ralentí)</option>
+                        </select>
+                    </div>
+                    <button id="btn-diagnosticar" class="btn-glow">Analizar Fallas <i class="fa-solid fa-microchip"></i></button>
+                </div>
+            </div>
+            <div class="diagnostic-right">
+                <div id="resultado-diagnostico" class="result-box">
+                    <div class="radar-scan"></div>
+                    <p class="wait-text">Esperando datos del vehículo...</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / Booking Section -->
+    <section id="contacto" class="contact-section">
+        <div class="contact-container glass">
+            <h2>Agenda tu <span>Cita</span></h2>
+            <p>Asegura el funcionamiento óptimo de tu motor. Reserva hoy.</p>
+            <form id="booking-form" class="booking-form">
+                <div class="form-row">
+                    <input type="text" id="nombre" placeholder="Nombre completo" required>
+                    <input type="text" id="vehiculo" placeholder="Marca y modelo del auto" required>
+                </div>
+                <div class="form-row">
+                    <input type="tel" id="telefono" placeholder="Teléfono / Celular" required>
+                    <input type="date" id="fecha" required>
+                </div>
+                <textarea id="mensaje" placeholder="Describe brevemente el problema (Opcional)" rows="3"></textarea>
+                <button type="submit" class="btn-primary" style="width: 100%; justify-content: center;">Confirmar Reserva <i class="fa-solid fa-calendar-check"></i></button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3>MECATRÓNICA <strong>ÁNGEL</strong></h3>
+                <p>Especialistas en diagnóstico avanzado y soluciones mecatrónicas.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Contacto</h4>
+                <p><i class="fa-solid fa-phone"></i> +51 987 654 321</p>
+                <p><i class="fa-solid fa-envelope"></i> contacto@mecatronicaangel.com</p>
+                <p><i class="fa-solid fa-location-dot"></i> Av. Tecnológica 123, Zona Industrial</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Mecatrónica Ángel. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
